@@ -1,0 +1,8 @@
+urbanenv/
+.venv/
+.venv-1/
+.env
+.env.example
+__pycache__/
+.pytest_cache/
+*.pyc
